@@ -1,0 +1,996 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+}
+
+:root {
+    --main-color: silver;
+    --text-color: #AD8003;
+    --border-color: #9C7108;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header {
+    position: relative;
+    width: 100%;
+    height: 100px;
+    background: var(--main-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.header .logo {
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    /* background: orange; */
+    background-image: url(./Images/logo.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    top: 50%;
+    left: 8%;
+    transform: translate(-50%, -50%);
+}
+
+.header .heading {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 24px;
+    color: var(--text-color);
+}
+
+/* .header .heading span {
+    color: #000;
+} */
+
+.header .menu-list {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translate(0%, -50%);
+    display: flex;
+}
+
+.header .menu-list li {
+    list-style-type: none;
+    margin: 8px;
+}
+
+.header .menu-list li a {
+    color: var(--text-color);
+    font-weight: 400;
+    transition: 0.3s ease;
+}
+
+.header .menu-list li a:hover {
+    color: var(--border-color);
+    font-weight: 600;
+}
+
+
+
+
+/* Home */
+.home {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: var(--main-color);
+    background-image: url(./Images/smoking-background-illustartion.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* border-bottom: 1px solid var(--border-color); */
+    overflow: hidden;
+}
+
+.home .intro-container {
+    position: absolute;
+    width: 500px;
+    height: 350px;
+    /* background: orange; */
+    top: 50%;
+    left: 23%;
+    transform: translate(-50%, -50%);
+}
+
+.home .intro-container .intro-text {
+    line-height: 2;
+    margin-top: 12px;
+    font-weight: 600;
+    margin-left: 5px;
+    margin-right: 5px;
+    color: var(--text-color);
+}
+
+.home .intro-container .intro-btn {
+    position: absolute;
+    padding: 10px 30px;
+    background: gold;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    bottom: -10px;
+    left: 15%;
+    transform: translate(-50%, -50%);
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--text-color);
+    transition: 0.3s ease;
+}
+
+.home .intro-container .intro-btn:hover {
+    background: var(--text-color);
+    color: gold;
+    border: 1px solid gold;
+}
+
+.home .intro-image-container {
+    position: absolute;
+    width: 500px;
+    height: 350px;
+    /* background: orange; */
+    top: 50%;
+    right: 5%;
+    transform: translate(0%, -50%);
+    background-image: url(./Images/milano-kings.jpeg);
+    background-position: center;
+    background-size: 500px 350px;
+    background-repeat: no-repeat;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+}
+
+
+
+
+/* About Us */
+.about-us {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: lightgrey;
+    overflow: hidden;
+}
+
+.about-us .heading {
+    position: absolute;
+    top: 12%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--text-color);
+}
+
+.about-us .heading span {
+    color: #000;
+}
+
+.about-us .box-one {
+    position: absolute;
+    width: 300px;
+    height: 400px;
+    /* background: orange; */
+    background-image: url(./Images/smoking-man-three.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    top: 60%;
+    left: 15%;
+    transform: translate(-50%, -50%);
+}
+
+.about-us .box-two {
+    position: absolute;
+    width: 300px;
+    height: 400px;
+    /* background: orange; */
+    background-image: url(./Images/smoking-woman-two.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    top: 60%;
+    left: 42%;
+    transform: translate(-50%, -50%);
+}
+
+.about-us .box-three {
+    position: absolute;
+    width: 530px;
+    height: 400px;
+    /* background: orange; */
+    top: 60%;
+    right: 5%;
+    transform: translate(0%, -50%);
+    text-align: left;
+}
+
+.about-us .box-three .about-text {
+    line-height: 1.8;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+
+
+
+/* Products */
+.products {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: var(--main-color);
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    /* It hides the heading */
+    overflow: hidden;
+}
+
+.products .heading {
+    position: absolute;
+    top: 12%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--text-color);
+}
+
+.products .grid-container {
+    position: absolute;
+    /* You will always give absolute position to the parent grid container. */
+    width: 95%;
+    height: 80vh;
+    /* background: orange;   */
+    top: 57%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    grid-template-columns: repeat(3, 350px);
+    align-items: center;
+    justify-content: center;
+    grid-gap: 100px;
+}
+
+.products .grid-container .box {
+    position: relative;
+    /* You will always give relative position to the grid boxes or grid children elements. */
+    width: 350px;
+    height: 450px;
+    /* background: lightblue; */
+    transition: 0.5s ease;
+}
+
+.products .grid-container .box:hover {
+    transform: translateY(-10px);
+}
+
+.products .grid-container .box .price-pack {
+    position: absolute;
+    width: 100%;
+    height: 75px;
+    /* background: green; */
+    border-bottom: 1px solid var(--border-color);
+}
+
+.products .grid-container .box .price-carton {
+    position: absolute;
+    width: 100%;
+    height: 75px;
+    /* background: brown; */
+    top: 16.5%;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.products .grid-container .box .price-pack h3,
+.products .grid-container .box .price-carton h3 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #000;
+}
+
+.products .grid-container .box .image-box {
+    position: absolute;
+    width: 100%;
+    height: calc(100% - (72px + 72px));
+    /* Height is calculated in accordance with 75px price and carton heading tag boxes. */
+    /* background: yellow; */
+    top: 33%;
+}
+
+.products .grid-container .box .image-box img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.products .grid-container .box-two-products .image-box img {
+    position: relative;
+    width: 100%;
+    height: 90%;
+    margin-top: 20px;
+}
+
+
+
+
+/* Products One */
+.products-one {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: var(--main-color);
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    /* You can also center grid container using flex box properties. */
+    overflow: hidden;
+}
+
+.products-one .grid-container {
+    position: absolute;
+    width: 95%;
+    height: 85vh;
+    /* background: orange; */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    grid-template-columns: repeat(3, 350px);
+    align-items: center;
+    justify-content: center;
+    grid-gap: 100px;
+}
+
+.products-one .grid-container .box {
+    position: relative;
+    width: 350px;
+    height: 450px;
+    /* background: lightblue; */
+    transition: 0.5s ease;
+}
+
+.products-one .grid-container .box:hover {
+    transform: translateY(-10px);
+}
+
+.products-one .grid-container .box .price-pack {
+    position: absolute;
+    width: 100%;
+    height: 75px;
+    /* background: green; */
+    border-bottom: 1px solid var(--border-color);
+}
+
+.products-one .grid-container .box .price-carton {
+    position: absolute;
+    width: 100%;
+    height: 75px;
+    /* background: brown; */
+    top: 16.5%;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.products-one .grid-container .box .price-pack h3,
+.products-one .grid-container .box .price-carton h3 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #000;
+}
+
+.products-one .grid-container .box .image-box {
+    position: absolute;
+    width: 100%;
+    height: calc(100% - (72px + 72px));
+    /* Height is calculated in accordance with 75px price and carton heading tag boxes. */
+    /* background: yellow; */
+    top: 33%;
+}
+
+.products-one .grid-container .box .image-box img {
+    position: relative;
+    width: 80%;
+    height: 100%;
+    margin-left: 25px;
+}
+
+
+
+
+/* Products Two */
+.products-two {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: var(--main-color);
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    /* You can also center grid container using flex box properties. */
+    overflow: hidden;
+}
+
+.products-two .grid-container {
+    position: absolute;
+    width: 95%;
+    height: 85vh;
+    /* background: orange; */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    grid-template-columns: repeat(3, 350px);
+    align-items: center;
+    justify-content: center;
+    grid-gap: 100px;
+}
+
+.products-two .grid-container .box {
+    position: relative;
+    width: 350px;
+    height: 450px;
+    /* background: lightblue; */
+    transition: 0.5s ease;
+}
+
+.products-two .grid-container .box:hover {
+    transform: translateY(-10px);
+}
+
+.products-two .grid-container .box .price-pack {
+    position: absolute;
+    width: 100%;
+    height: 75px;
+    /* background: green; */
+    border-bottom: 1px solid var(--border-color);
+}
+
+.products-two .grid-container .box .price-carton {
+    position: absolute;
+    width: 100%;
+    height: 75px;
+    /* background: brown; */
+    top: 16.5%;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.products-two .grid-container .box .price-pack h3,
+.products-two .grid-container .box .price-carton h3 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #000;
+}
+
+.products-two .grid-container .box .image-box {
+    position: absolute;
+    width: 100%;
+    height: calc(100% - (72px + 72px));
+    /* Height is calculated in accordance with 75px price and carton heading tag boxes. */
+    /* background: yellow; */
+    top: 33%;
+}
+
+.products-two .grid-container .box .image-box img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    /* margin-left: 25px; */
+}
+
+.products-two .grid-container .box-two-products-two {
+    position: relative;
+    width: 750px;
+    height: 450px;
+    /* background: lightblue; */
+    transition: none;
+}
+
+.products-two .grid-container .box-two-products-two:hover {
+    transform: translateY(0px);
+}
+
+.products-two .grid-container .box-two-products-two .products-info {
+    line-height: 1.8;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+
+
+
+/* Reviews */
+.reviews {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: lightgray;
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    /* You can also center grid container using flex box properties. */
+    overflow: hidden;
+}
+
+.reviews .heading {
+    position: absolute;
+    top: 12%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--text-color);
+}
+
+.reviews .heading span {
+    color: #000;
+}
+
+.reviews .grid-container {
+    position: absolute;
+    /* You will always give absolute position to the parent grid container. */
+    width: 98%;
+    height: 80vh;
+    /* background: orange;   */
+    top: 57%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    grid-template-columns: repeat(3, 400px);
+    align-items: center;
+    justify-content: center;
+    grid-gap: 30px;
+}
+
+.reviews .grid-container .box {
+    position: relative;
+    width: 400px;
+    height: 375px;
+    /* background: lightblue; */
+    background: gold;
+    border: 1px solid var(--border-color);
+    box-shadow: 5px 5px 5px var(--border-color);
+    color: var(--text-color);
+    transition: 0.5s ease;
+}
+
+.reviews .grid-container .box:hover {
+    background: var(--text-color);
+    border: 1px solid gold;
+    box-shadow: 5px 5px 5px gold;
+    color: gold;
+}
+
+/* Note: In order to give transition color to text and fonts, you will give text color in grid box while turn off the text color for all the tags called separately with other class boxes. Then you will get proper text hover effect in a grid display, grid system or grid boxes...!!! */
+
+.reviews .grid-container .box .image-box {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    top: 25%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    /* background: brown; */
+    /* background-image: url(./Images/smoking-man.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat; */
+}
+
+.reviews .grid-container .box .image-box img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.reviews .grid-container .box h3 {
+    position: absolute;
+    top: 18%;
+    left: 62%;
+    transform: translate(-50%, -50%);
+    /* color: var(--text-color); */
+}
+
+.reviews .grid-container .review-box-two h3 {
+    position: absolute;
+    top: 18%;
+    left: 67%;
+    transform: translate(-50%, -50%);
+    /* color: var(--text-color); */
+    text-wrap: nowrap;
+}
+
+.reviews .grid-container .review-box-three h3 {
+    position: absolute;
+    top: 18%;
+    left: 65%;
+    transform: translate(-50%, -50%);
+    /* color: var(--text-color); */
+}
+
+.reviews .grid-container .box .star-list {
+    position: absolute;
+    top: 30%;
+    left: 65%;
+    transform: translate(-50%, -50%);
+    display: flex;
+}
+
+.reviews .grid-container .box .star-list li {
+    list-style-type: none;
+    margin: 3px;
+    /* color: var(--text-color); */
+}
+
+.reviews .grid-container .box .reviews-text {
+    line-height: 1.5;
+    margin-top: 165px;
+    margin-left: 12px;
+    margin-right: 12px;
+    /* color: var(--text-color); */
+    font-weight: 400;
+}
+
+
+
+
+/* Contact Us */
+.contact-us {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: var(--main-color);
+    overflow: hidden;
+}
+
+.contact-us .heading {
+    position: absolute;
+    top: 12%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--text-color);
+}
+
+.contact-us .heading span {
+    color: #000;
+}
+
+.contact-us .form-container {
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background: var(--text-color);
+    top: 58%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+}
+
+.contact-us .form-container form input {
+    position: relative;
+    width: 80%;
+    height: 50px;
+    left: 50%;
+    transform: translate(-50%);
+    margin-top: 20px;
+    background: transparent;
+    border: 1px solid gold;
+    outline: none;
+    padding: 0px 12px;
+    color: gold;
+}
+
+.contact-us .form-container form textarea {
+    position: relative;
+    width: 80%;
+    height: 150px;
+    left: 50%;
+    transform: translate(-50%);
+    margin-top: 15px;
+    background: transparent;
+    border: 1px solid gold;
+    outline: none;
+    padding: 12px 12px;
+    color: gold;
+    resize: none;
+}
+
+.contact-us .form-container form input::placeholder {
+    color: gold;
+}
+
+.contact-us .form-container form textarea::placeholder {
+    color: gold;
+}
+
+.contact-us .form-container form .submit-btn {
+    position: relative;
+    padding: 10px 30px;
+    background: gold;
+    left: 50%;
+    transform: translate(-50%);
+    margin-top: 15px;
+    border: 1px solid gold;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--text-color);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-us .form-container form .submit-btn:hover {
+    background: var(--text-color);
+    color: gold;
+}
+
+.contact-us .address-box {
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background: var(--text-color);
+    top: 58%;
+    right: -13%;
+    transform: translate(-50%, -50%);
+    text-align: left;
+    /* padding: 0px 12px; */
+}
+
+.contact-us .address-box h3 {
+    position: relative;
+    font-size: 20px;
+    margin-top: 25px;
+    left: 50%;
+    transform: translate(-50%);
+    text-align: center;
+    color: gold;
+}
+
+.contact-us .address-box .address-line {
+    line-height: 4;
+    font-weight: 400;
+    color: gold;
+    margin-left: 14px;
+}
+
+.contact-us .image-container {
+    position: absolute;
+    width: 300px;
+    height: 450px;
+    top: 58%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* background: var(--text-color); */
+}
+
+.contact-us .image-container .image-one {
+    position: relative;
+    width: 280px;
+    height: calc((450px / 2) - 10px);
+    /* background: gold; */
+    left: 50%;
+    transform: translate(-50%);
+}
+
+.contact-us .image-container .image-two {
+    position: relative;
+    width: 280px;
+    height: calc(100% - (450px / 2 - (2px)));
+    /* background: gold; */
+    top: 8px;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+.contact-us .image-container .image-one img {
+    position: relative;
+    width: 100%;
+    height: 80%;
+    margin-top: 10px;
+}
+
+.contact-us .image-container .image-two img {
+    position: relative;
+    width: 100%;
+    height: 90%;
+    margin-top: 10px;
+}
+
+
+
+
+/* Footer */
+.footer {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    background: lightgrey;
+}
+
+.footer h3 {
+    position: absolute;
+    top: 22%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 24px;
+    color: var(--text-color);
+}
+
+.footer h3 span {
+    color: #000;
+}
+
+.footer .input-box {
+    position: absolute;
+    width: 35%;
+    height: 62px;
+    /* background: orange; */
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer .input-box input {
+    position: relative;
+    width: 300px;
+    height: 62px;
+    margin-right: 0px;
+    padding: 0px 12px;
+    outline: none;
+    border: none;
+    background: gold;
+    color: var(--text-color);
+}
+
+/* .footer .input-box .subscribe-btn {
+    position: relative;
+    width: 180px;
+    height: 62px;
+    background: var(--border-color);
+    right: 0px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    color: gold;
+    cursor: pointer;
+}  */
+/* padding: 20px 50px; */
+/* Do not give padding to adjust the button according to input box div dimensions. You have to hard code the dimensions. */
+
+.footer .input-box .subscribe-btn {
+    position: relative;
+    width: 180px;
+    height: 62px;
+    background: var(--border-color);
+    right: 0px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    color: gold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* padding: 20px 50px; */
+/* Do not give padding to adjust the button according to input box div dimensions. You have to hard code the dimensions. */
+
+/* .footer .social-media {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+} */
+
+/* .footer .social-media li {
+    list-style-type: none;
+    margin: 10px;
+} */
+
+
+.footer .social-media-box {
+    position: absolute;
+    width: 35%;
+    height: 65px;
+    /* background: orange; */
+    bottom: 3%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer .social-media-box a {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: gold;
+    margin: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.footer .social-media-box a:hover {
+    background: gold;
+    color: var(--border-color);
+}
+
+.footer hr {
+    position: absolute;
+    width: 80%;
+    height: 1px;
+    bottom: 0px;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    border-color: var(--border-color);
+}
+
+.foot-note {
+    position: relative;
+    width: 100%;
+    height: 100px;
+    background: lightgrey;
+}
+
+.foot-note h4 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 15px;
+    color: var(--text-color);
+}
+
+
+.foot-note img {
+    position: absolute;
+    top: 50%;
+    left: 35%;
+    transform: translate(-50%, -50%);
+}
+
+.foot-note .footer-icon-top a {
+    position: absolute;
+    padding: 14px;
+    background: var(--text-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    top: 50%;
+    right: 5%;
+    transform: translate(-50%, -50%);
+    color: gold;
+    border: 2px solid var(--border-color);
+    border-radius: 5px;
+    outline: 2px solid transparent;
+    transition: 0.3s ease;
+}
+
+.foot-note .footer-icon-top a:hover {
+    outline-color: gold;
+}
